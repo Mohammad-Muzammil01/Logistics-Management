@@ -12,6 +12,11 @@ The core purpose of this project is to:
 
 ---
 
+
+## 🚀 Live Demo
+
+🌐 [Visit the Live App](https://cff3r8fv-3000.inc1.devtunnels.ms/)
+
 ## ❖ Tech Stack
 
 ### Backend
